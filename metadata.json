@@ -1,0 +1,6 @@
+{
+  "name": "SHADOW LEGION OS",
+  "description": "Universal cross-device web operating environment developed by SHADOW LEGION with adaptive desktop, tablet, and mobile workspaces, local and cloud sync, and LISA AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
